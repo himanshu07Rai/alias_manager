@@ -240,6 +240,8 @@ Copy into `examples.json` and run `alias_manager import examples.json`:
   "tmuxnew": "tmux new -s",
   "tn": "tmux new -s",
   "ts": "tmux attach -t",
+  "myip": 'echo "IPv4: $(curl -4 -s https://ifconfig.me)"; echo "IPv6: $(curl -6 -s https://ifconfig.me)"',
+  "ports": "lsof -i -P -n | grep LISTEN"
 }
 ```
 
