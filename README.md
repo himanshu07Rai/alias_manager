@@ -5,7 +5,7 @@ A CLI tool to manage shell aliases persistently across sessions. Supports **bash
 ## Install
 
 ```sh
-go install alias_manager@latest
+go install github.com/himanshu07Rai/alias_manager@latest
 # or build from source:
 git clone <repo>
 cd alias_manager
