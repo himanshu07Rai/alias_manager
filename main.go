@@ -3,6 +3,7 @@ package main
 import (
 	"bufio"
 	"fmt"
+	"io"
 	"os"
 	"strings"
 )
@@ -212,7 +213,8 @@ func exportCommand(args []string) {
 func promptInput(prompt string) string {
 	fmt.Print(prompt)
 	input, err := stdinReader.ReadString('\n')
-	if err != nil {
+	// ReadString can return the final line together with EOF.
+	if err != nil && !(err == io.EOF && len(input) > 0) {
 		fmt.Println()
 		os.Exit(0)
 	}
